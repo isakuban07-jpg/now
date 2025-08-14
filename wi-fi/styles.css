@@ -1,0 +1,65 @@
+/* Общий стиль */
+body {
+  margin: 0;
+  padding: 0;
+  background: #000;
+  color: #eee;
+  font-family: sans-serif;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+  max-width: 600px;
+}
+
+/* Кнопка */
+.start-button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  background: #76c7c0;
+  color: black;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.start-button:hover {
+  transform: scale(1.05);
+}
+
+/* Скрытый чекбокс */
+#trigger {
+  display: none;
+}
+
+/* Скример */
+.screamer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: black;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* Показать скример при нажатии */
+#trigger:checked ~ .screamer {
+  display: flex;
+}
+
+.screamer-content img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
